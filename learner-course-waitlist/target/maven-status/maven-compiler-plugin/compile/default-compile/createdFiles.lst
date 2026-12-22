@@ -1,0 +1,8 @@
+com/example/waitlist/OperationResult.class
+com/example/waitlist/Main.class
+com/example/waitlist/OperationResult$Code.class
+com/example/waitlist/CourseOffering.class
+com/example/waitlist/Learner.class
+com/example/waitlist/CourseOfferingService.class
+com/example/waitlist/OfferingSnapshot.class
+com/example/waitlist/EnrollmentStatus.class
